@@ -1,4 +1,4 @@
-# Sock ()
+# Sock (noqeri-net)
 
 **Networking and sockets.**
 
