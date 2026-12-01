@@ -1,6 +1,10 @@
-# noqeri-net
+# Sock ()
 
-Part of the Noqeri project ecosystem.
+**Networking and sockets.**
+
+## Overview
+
+Sock provides networking primitives and socket abstractions for establishing and managing network connections.
 
 ## License
 
